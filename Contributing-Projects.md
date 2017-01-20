@@ -14,14 +14,14 @@ If you want to contribute a project, or have to because you took the seminar, yo
 - Text files should be markdown  
 - Text files need a yaml front matter  
 - Image files need fixed formats  
+- You need to follow a fixed folder structure and naming convention
 - Spell check the hell out of it  
 - English please  
 - Folder names need to be URL save  
-- You need to follow a fixed folder structure and naming convention
 - If you want a different license then the projects one you need to specify it  
 - Code should be contributed as sketch and linked instead of pasting it here  
 
-You can see the source for an example project here.  
+You can see the source for an example project [here](https://github.com/fabianmoronzirfas/gestalten-in-code/tree/master/projects/example).  
 
 ## Structure  
 
@@ -60,7 +60,7 @@ Your `index.md` needs a yaml front matter to be parsed. It should contain the fo
 
 You can extend these informations if you need to with [yaml syntax](https://en.wikipedia.org/wiki/YAML). These values can then be accessed within your markdown like this `{{my_variable}}`. Normally you should not need this.  
 
-The layout variable is fixed. Do not change it. All others can be named by you. Titles should be `Title Case`, the `authors` and `authors-url` arrays need to be in the right order.  
+The layout variable is fixed. Do not change it. All other entries should be changed by you. Titles should be `Title Case`, the `authors` and `authors-url` arrays need to be in the right order.  
 
 ## Images  
 
@@ -85,7 +85,7 @@ These are for showing things from your project. Make them 500 × 500 pixels.
 
 ### Thumbnail Images  
 
-Thumbnails will be used to create overviews of projects and for mobile versions of the page. Make them 128 × 128 pixels.  
+Thumbnails will be used to create overviews of projects and for mobile versions of the page. Make them 128 × 128 pixels. Each thumbnail needs to have exactly the same name as the image it is for with the `-thumb` addition. For example: If you image is named `out.png` its thumbnail is named `out-thumb.png`. They also are located directly next to it.  
 
 ## Style  
 
@@ -101,4 +101,5 @@ You can add code into the page but just short snippets if you want to highlight 
 
 ## License  
 
-All the code, images, PDFs and texts are under MIT License. If you really need a different license you need to specify it. Don't make it to restrictive. Sharing means ❤!
+All the code, images, PDFs and texts are under MIT License. If you really need a different license you need to specify it. Don't make it to restrictive. Sharing means ❤  
+
