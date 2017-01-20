@@ -12,7 +12,7 @@ Awesome You want to contribute a project! 👍
 If you want to contribute a project, or have to because you took the seminar, you should take the following things in account:   
 
 - Text files should be markdown  
-- Text files need a yaml frontmatter  
+- Text files need a yaml front matter  
 - Image files need fixed formats  
 - Spell check the hell out of it  
 - English please  
@@ -36,15 +36,20 @@ Your folder structure should be as the following example:
     ├── splash.png
     └── index.md
 
-The main folder only contains three files: `index.md`, `splash.png` and `thumb.png` (the sizes for these are defined in the [Images section](#Images)). You can place additional files in the folder assets. Images go into `assets/images/` PDFs go into `assets/pdfs/`. If you need anything else create a folder in assets that contains other files.  
+The main folder only contains three files: `index.md`, `splash.png` and `thumb.png` (the sizes for these are defined in the [Images section](#images)). You can place additional files in the folder assets. Images go into `assets/images/` PDFs go into `assets/pdfs/`. If you need anything else create a folder in assets that contains other files.  
 
-## Markdown Files  
+## Markdown Files & Syntax   
 
 Your whole project should fit into the `index.md` file. Use simple Markdown [M↓] to write your text. You can take a look into the basic Markdown rules [here](http://daringfireball.net/projects/markdown/syntax).  
 
-## Frontmatter  
+You can use different headings throughout your index.md. Just remember to not skip headings. Keep your structure logical. The title of your project will be inserted at the top as `h1`, in Markdown `#`. Don't add it again. Start at `h2` or the Markdown equivalent `##`. __Don't forget titles are `Title Case`.__  
 
-Your `index.md` needs a yaml frontmatter to be parsed. It should contain the following basic informations:  
+> The six heading elements, H1 through H6, denote section headings. Although the order and occurrence of headings is not constrained by the HTML DTD, documents should not skip levels (for example, from H1 to H3), as converting such documents to other representations is often problematic.  
+> [w3.org](https://www.w3.org/MarkUp/html-spec/html-spec_5.html#SEC5.4)  
+
+## Front matter  
+
+Your `index.md` needs a yaml front matter to be parsed. It should contain the following basic informations:  
 
     ---
     layout: project
@@ -59,14 +64,41 @@ The layout variable is fixed. Do not change it. All others can be named by you. 
 
 ## Images  
 
-There are 3 different kinds of images. Splash images, normal images and thumbnails. All images should be PNG 24 images.  
+There are 3 different kinds of images. Splash images, normal images and thumbnails. All images should be PNG 24 images. For each splash or normal image there needs to be a thumbnail!  
 
-__!Your project at least needs a splash and a thumbnail.__  
+__!Your project at least needs a splash and a thumbnail for it.__  
 
-### Splash images  
+| Type      | Size in Pixels | Format |
+| :--       | :--            | :--    |
+| Splash    | 800 × 450      | PNG    |
+| Normal    | 500 × 500      | PNG    |
+| Thumbnail | 128 × 128      | PNG    |
 
-A splash image can be used to show large things. For 
+### Splash Images  
+
+A splash image can be used to show large things. For the sake of loading time your splashes should have the size of 800 × 450 pixels.  
+
+### Normal Images  
+
+These are for showing things from your project. Make them 500 × 500 pixels.  
+
+
+### Thumbnail Images  
+
+Thumbnails will be used to create overviews of projects and for mobile versions of the page. Make them 128 × 128 pixels.  
+
 ## Style  
+
+To have a good site you need to spell check your text. It is really embarrassing to have pages with lots of typos. All text are written in English.  
+
 ## Naming  
+
+To make this work with the world wide world of webs folder and file names need to be URL safe. That means no upper case, no special characters, no German "Umlaute", no white spaces.  
+
 ## Code  
+
+You can add code into the page but just short snippets if you want to highlight something special. If you want to add whole sketches please see the guides on contributing sketches in this wiki.  
+
 ## License  
+
+All the code, images, PDFs and texts are under MIT License. If you really need a different license you need to specify it. Don't make it to restrictive. Sharing means ❤!
