@@ -1,0 +1,24 @@
+{
+  "name": "gestalten-in-code.wiki",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "toc":"./node_modules/.bin/markdown-toc -i Contributing-Projects.md",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fabianmoronzirfas/gestalten-in-code.wiki.git"
+  },
+  "keywords": [],
+  "author": "Fabian 'fabiantheblind' Morón Zirfas <fabian.moron.zirfas@gmail.com> (http://fabianmoronzirfas.me)",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/fabianmoronzirfas/gestalten-in-code.wiki/"
+  },
+  "homepage": "https://github.com/fabianmoronzirfas/gestalten-in-code.wiki",
+  "dependencies": {
+    "markdown-toc": "^1.1.0"
+  }
+}

@@ -3,7 +3,22 @@ Contributing Projects
 
 ## Table of Contents
 
+<!-- toc -->
 
+- [Preamble](#preamble)
+- [Structure](#structure)
+- [Markdown Files & Syntax](#markdown-files--syntax)
+- [Front matter](#front-matter)
+- [Images](#images)
+  * [Splash Images](#splash-images)
+  * [Normal Images](#normal-images)
+  * [Thumbnail Images](#thumbnail-images)
+- [Style](#style)
+- [Naming](#naming)
+- [Code](#code)
+- [License](#license)
+
+<!-- tocstop -->
 
 ## Preamble 
 
@@ -101,5 +116,5 @@ You can add code into the page but just short snippets if you want to highlight 
 
 ## License  
 
-All the code, images, PDFs and texts are under MIT License. If you really need a different license you need to specify it. Don't make it to restrictive. Sharing means ❤  
+All the code, images, PDFs and texts are under MIT License. If you really need a different license you need to specify it. Don't make it to restrictive. Sharing means ❤
 
