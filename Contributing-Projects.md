@@ -40,7 +40,7 @@ You can see the source for an example project [here](https://github.com/fabianmo
 
 ## Structure  
 
-Your folder structure should be as the following example:  
+All projects go into the folder `/projects/` (duh) and need a unique [URL save](#naming) folder name. Your folder structure should be as the following example:  
 
     .
     ├── assets
