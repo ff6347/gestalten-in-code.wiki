@@ -66,16 +66,24 @@ You can use different headings throughout your index.md. Just remember to not sk
 
 Your `index.md` needs a yaml front matter to be parsed. It should contain the following basic informations:  
 
-    ---
-    layout: project
-    title: Rabbit Season vs. Duck Season  
-    authors: [Bugs Bunny, Duffy Duck, Elmar Fudd]
-    authors-url: [https://example.com,https://example.com,https://example.com]
-    ---
+```yaml
+--- 
+authors: 
+  - "Bugs Bunny"
+  - "Duffy Duck"
+  - "Elmar Fudd"
+authors-url: 
+  - "https://example.com"
+  - "https://example.com"
+  - "https://example.com"
+layout: project
+title: "Rabbit Season vs. Duck Season"
+---
+```
 
 You can extend these informations if you need to with [yaml syntax](https://en.wikipedia.org/wiki/YAML). These values can then be accessed within your markdown like this `{{my_variable}}`. Normally you should not need this.  
 
-The layout variable is fixed. Do not change it. All other entries should be changed by you. Titles should be `Title Case`, the `authors` and `authors-url` arrays need to be in the right order.  
+The layout variable is fixed. Do not change it. All other entries should be changed by you. Titles should be `Title Case`, the `authors` and `authors-url` arrays need to be in the right order. You can check if your yaml syntax is right with [yamllint.com](http://www.yamllint.com/) .  
 
 ## Images  
 
