@@ -78,6 +78,7 @@ authors-url:
   - "https://example.com"
 layout: project
 title: "Rabbit Season vs. Duck Season"
+type: project
 ---
 ```
 
