@@ -1,22 +1,99 @@
+## Table of Contents
+<!-- MarkdownTOC -->
+
+- Awesome
+- Where to Add My Files?
+- What Files?
+- Markdown and Front Matter
+- Code
+
+<!-- /MarkdownTOC -->
+
+## Awesome
+
+You want to contribute. Thank you. Take a look at these informations below to make it as smooth as possible.  
+
+## Where to Add My Files?  
+
+If you want to contribute a sketch please sort it into one of the category folders. If you are contributing your sketch to a category where there are no sketches for P5.js, feel free to create that folder.  
+
+Then give your subfolder a meaningful, short and url save name (no whitspaces, hyphens are cool, lowercase no special characters, english please).  
+
+```txt
+.
+├── chance
+│   ├── basiljs
+│   ├── p5js
+│   └── processing
+├── color
+│   ├── basiljs
+│   ├── p5js
+│   └── processing
+├── data
+│   ├── basiljs
+│   ├── p5js
+│   └── processing
+├── form
+│   ├── 2d
+│   └── 3d
+├── grid
+│   ├── basiljs
+│   ├── extendscript
+│   ├── p5js
+│   └── processing
+├── interact
+│   ├── basiljs
+│   ├── p5js
+│   └── processing
+├── motion
+│   ├── p5js
+│   └── processing
+├── repeat
+│   ├── basiljs
+│   ├── extendscript
+│   ├── p5js
+│   └── processing
+└── typography
+    ├── basiljs
+    ├── extendscript
+    ├── frameworks_logo
+    ├── p5js
+    └── processing
+```
+
+## What Files?
 
 A PR for P5.js has to have the following files:  
 
 - index.md (see example below)
 - index.js (with your code)
-- out.png (an image of the example in 500 × 500 px)
-- thumb.png (a thumbnail of the out.png in 128 × 128 px)
+- out.png (an image of the example in 500 × 500 px PNG)
+- thumb.png (a thumbnail of the out.png in 128 × 128 px PNG)
 
-The index.md for P5.js should look like this (elements in square brackets should be edited):  
+## Markdown and Front Matter
 
+The index.md for P5.js should look like the example below.
+
+- The P5.js Tag should stay as well so the system can sort it where it belongs.  
+- The permalink should reflect  
+    1. The folder where you added your sketch (some of the categories)
+    2. The name of your sketch, lowercase no whitespaces  
+
+
+Please change everything to your liking except the layout.  
 
     ---  
     layout: p5js
-    author: [Max Mustermann]
-    author-url: [https://my-homepage.tld]
-    title: [My cool example]
-    tags: [P5.js,[CATEGORY], [ADDITIONAL CATEGORIES], Law of Something]
-    permalink: /[CATEGORY]/[my-title]/
-    summary: [A short summary of my example used for the overview pages.]
+    author: Your Name
+    author-url: https://my-homepage.tld
+    title: My cool example
+    tags: 
+      - P5.js
+      - color
+      - repeat
+      - Law of Something
+    permalink: /color/my-cool-example/
+    summary: A short summary of my example used for the overview pages.
     ---  
     
     Your additional explanation or even additional images come here!  
@@ -37,6 +114,7 @@ The right way is (just a single whitespace):
     ---
 
 
+## Code
 
 The content of the the index.js file will be shown in a `div` called `sketch`. So a simple `index.js` could look like this:  
 

@@ -1,6 +1,3 @@
-Contributing Projects
-=====================
-
 ## Table of Contents
 
 <!-- toc -->
