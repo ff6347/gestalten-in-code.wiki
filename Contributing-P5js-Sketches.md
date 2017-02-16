@@ -1,13 +1,16 @@
 ## Table of Contents
-<!-- MarkdownTOC -->
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- Awesome
-- Where to Add My Files?
-- What Files?
-- Markdown and Front Matter
-- Code
 
-<!-- /MarkdownTOC -->
+- [Awesome](#awesome)
+- [Where to Add My Files?](#where-to-add-my-files)
+- [What Files?](#what-files)
+- [Markdown and Front Matter](#markdown-and-front-matter)
+- [Code](#code)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 
 ## Awesome
 
